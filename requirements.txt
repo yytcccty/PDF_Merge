@@ -1,0 +1,2 @@
+# python version 3.11.18
+pypdf==7.2.0
