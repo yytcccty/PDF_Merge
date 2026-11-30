@@ -2,7 +2,7 @@ from pypdf import PdfWriter
 
 if __name__ == '__main__':
 
-    path = "C:/Users/76925/OneDrive - The Hong Kong Polytechnic University/Documents/Courses/AAE6001/Certificates/"
+    path = ""
     merger = PdfWriter()
 
     pdf_files = [path + f"No_{i}.pdf" for i in range(1, 11)]
