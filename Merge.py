@@ -1,3 +1,4 @@
+# Merge PDFs sequentially
 from pypdf import PdfWriter
 
 if __name__ == '__main__':
@@ -11,7 +12,7 @@ if __name__ == '__main__':
         merger.append(pdf)
 
     merger.write(path + "Merged.pdf")
-    merger.close()  # 可选，但建议加上
+    merger.close()
 
     print("Finished successfully")
 
